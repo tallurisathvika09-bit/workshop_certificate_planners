@@ -1,0 +1,6 @@
+flask
+pandas
+fpdf
+gunicorn
+werkzeug
+python-dotenv
